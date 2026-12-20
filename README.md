@@ -86,3 +86,11 @@ I am extending practical skills in **reproducible SQL analytics, analytical Pyth
 - **Browse all repositories:** [Project portfolio](https://github.com/nanozie-coder?tab=repositories)
 
 *All public-data analyses and synthetic/academic case studies should be read with their individual methodological limitations and source disclosures.*
+
+---
+
+## Intellectual Property & Commercial Licensing
+
+© 2026 Ndubuisi Anozie. All rights reserved in original materials authored and owned by Ndubuisi Anozie. Third-party and contributor rights, existing licences and applicable law remain unaffected.
+
+For authorised reuse or commercial licensing, contact the repository owner. See [LICENSE.md](LICENSE.md).
