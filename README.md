@@ -1,37 +1,51 @@
 # Ndubuisi Anozie
 
-### Power & Energy Performance | Business Intelligence | Data Analytics | Business Analysis
+### Energy & Operational Performance | Business Intelligence | Data Analytics | Business Analysis
 
-I combine **approximately 19 years of experience in Nigeria's power-generation sector** with hands-on work in **Power BI, SQL Server, Python, Excel, Tableau and business analysis**. My focus is transforming operational, regulatory and business data into **reliable performance indicators, decision-ready dashboards and actionable management insights**.
+I bring a background in power-generation performance, plant efficiency and reliability leadership together with practical expertise in Power BI, SQL Server, Python, Excel, Tableau and business analysis. My focus is turning operational, commercial and regulatory data into reliable indicators, decision-ready dashboards and actionable management insights.
 
-My background includes leading **plant efficiency and reliability performance reporting at Transcorp Power**, alongside more recent analytics projects spanning **electricity generation, electricity distribution, EV battery health, service operations and business transformation**.
+My portfolio spans energy and infrastructure, service operations, workforce research and business transformation, with an emphasis on data assurance, analytical judgement and practical decision support.
 
-> **Portfolio note:** The case studies below include independent public-data analyses, synthetic analytical exercises and academic business-analysis scenarios. They are not presented as engagements commissioned or endorsed by the named organisations.
+> Portfolio note: These projects include independent public-data analyses, synthetic exercises, internship research and academic scenarios. They are not presented as commissioned or endorsed by named organisations. Each case study has its own scope and interpretation boundaries.
 
 ---
 
-## Featured projects
+## Featured projects — four practice areas
 
-### ⚡ Electricity and energy intelligence
+### Energy & Power Sector Intelligence
 
-| Project | What it demonstrates | Tools |
+| Project | Decision focus | Tools |
 |---|---|---|
-| **[DESI–BEDC: Distribution Executive & Service Intelligence](https://github.com/nanozie-coder/DESI-BEDC-Distribution-Intelligence)** | Independent NERC/BEDC public-data proof of concept with four modules: feeder coverage, service-band transitions, energy-cap review and executive decision intelligence. | SQL Server, T-SQL, Power BI, DAX |
-| **[Ikeja Electric Decision Intelligence](https://github.com/nanozie-coder/Ikeja-Electric-Decision-Intelligence)** | Public-data commercial performance, indicative ATC&C analysis, Band A service-event intelligence and exception prioritisation. | Power BI, Power Query, DAX |
-| **[Nigeria Power Generation Performance Benchmark](https://github.com/nanozie-coder/Nigeria-Power-Generation-Performance-Benchmark)** | 24-month NERC-based comparison of generating plants, availability, capacity utilisation and illustrative generation-uplift scenarios. | Power BI, DAX, Power Query |
-| **[Gas Turbine Performance, Maintenance & Fuel Efficiency Analytics](https://github.com/nanozie-coder/gas-turbine-performance-analytics)** | Three-unit analytical case study of derating, outages, maintenance recovery, heat rate and fuel-efficiency opportunities. | Power BI, data modelling, DAX |
+| **[DESI — Delta Electricity Service Intelligence](https://github.com/nanozie-coder/DESI-BEDC-Distribution-Intelligence)** | Independent NERC/BEDC public-data proof of concept: feeder coverage, service-band transitions, energy-cap review and executive intelligence. | SQL Server, Power BI, DAX |
+| **[Electricity Distribution Decision Intelligence](https://github.com/nanozie-coder/Electricity-Distribution-Intelligence-Portfolio)** | Independent Ikeja Electric historical case study: indicative ATC&C, energy-to-cash conversion and sampled Band A service exceptions. | Power BI, Power Query, DAX |
+| **[Nigeria Power Generation Performance Benchmark](https://github.com/nanozie-coder/Nigeria-Power-Generation-Performance-Benchmark)** | NERC-based plant benchmarking, availability, utilisation and illustrative generation-uplift scenarios. | Power BI, DAX |
+| **[Gas Turbine Performance & Fuel Efficiency](https://github.com/nanozie-coder/Gas-Turbine-Performance-Portfolio)** | Synthetic three-unit case study: derating, maintenance recovery, heat rate and illustrative fuel-cost opportunity. | Power BI, DAX |
+| **[EV Battery Health & Degradation](https://github.com/nanozie-coder/EV-Battery-Analytics-Portfolio)** | Synthetic battery fleet diagnostics, lifecycle trends and statistical sensitivity analysis. | SQL Server, Python, Excel, Power BI |
+
+### Enterprise & Commercial Analytics
+
+| Project | Decision focus | Tools |
+|---|---|---|
+| **[Customer Support SLA & Operations Analytics](https://github.com/nanozie-coder/Customer-Support-SLA-Portfolio)** | SLA compliance, escalation exposure, workload and management decision support. | Power BI, DAX, Power Query |
+
+### Workforce & Research Analytics
+
+| Project | Decision focus | Tools |
+|---|---|---|
+| **[WELL — Workforce Experience & Lifestyle Lab](https://github.com/nanozie-coder/WELL-Workforce-Mental-Health-Productivity-Analytics)** | Internship case study: workforce well-being, work arrangements and productivity; aggregate analytical findings. | SQL Server, Python, Power BI |
+| **[Impact of Food Prices on Health](https://github.com/nanozie-coder/Food-Prices-and-Health-Analytics)** | Internship research case study: food inflation, healthy-diet affordability and nutrition indicators. | SQL Server, Python, Power BI |
+
+### Business Analysis & Decision Intelligence
+
+| Project | Decision focus | Tools |
+|---|---|---|
+| **[Business Analysis Capstone Portfolio](https://github.com/nanozie-coder/business-analysis-capstone-portfolio)** | Academic simulated PayWave and Smart Retail Connect transformation cases: requirements, business cases and executive deliverables. | Requirements engineering, process mapping, Agile |
 
 **Recent example — DESI–BEDC:** A source-reconciliation exercise recovered **114 omitted October publication records**, eliminating an apparent **87.5% feeder-coverage growth** trend. The corrected comparison showed **240 distinct published feeder identities in each month and 0.0% growth**. This is a data-assurance finding, **not** a claim about newly commissioned physical feeders.
 
-### 📊 Data, operations and analytical decision support
+### Portfolio access and commercial enquiries
 
-| Project | What it demonstrates | Tools |
-|---|---|---|
-| **[EV Battery Health, Degradation & Lifecycle Analytics](https://github.com/nanozie-coder/EV-Battery-Health-Degradation-Analytics)** | **Synthetic-data** battery SOH, charging, degradation and early-warning analysis; statistical validation and cautious risk interpretation. | SQL Server, Python, Power BI, Excel |
-| **[Customer Support SLA & Operations Analytics](https://github.com/nanozie-coder/Customer-Support-SLA-Operations-Analytics)** | Ticket-level operations analysis, SLA compliance, escalation exposure and workforce workload reporting. | Power BI, DAX, Power Query |
-| **[Business Analysis Capstone Portfolio](https://github.com/nanozie-coder/business-analysis-capstone-portfolio)** | Two **academic simulated** transformation projects: PayWave and Smart Retail Connect, with requirements, user stories, business cases and executive deliverables. | Business analysis, process mapping, requirements engineering |
-
-**Interactive report:** [Explore the Nigeria Power Generation Performance Benchmark in Power BI](https://app.powerbi.com/view?r=eyJrIjoiNzg5ZjI5MDYtNDlhMS00ZWQ1LWIyZDgtNTkxNjcwMDllMGVjIiwidCI6ImE4ZmVlMjljLTNmNDktNDdmZC1iOTRiLWM3MzEwNjdhMTkwNiJ9).
+Selected projects are presented as executive showcases with reviewed dashboard previews, case studies and high-level methodologies. Complete implementations are maintained under controlled access where appropriate. Authorised demonstrations and commercial licensing may be discussed subject to applicable rights. Independent interactive report links are not promoted here pending access review.
 
 ---
 
